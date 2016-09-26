@@ -2,3 +2,6 @@ Welcome to the HTTP-sandbox wiki!
 
 * [Server-Side Access Control](https://developer.mozilla.org/en-US/docs/Web/HTTP/Server-Side_Access_Control)
 
+## [class XMLHttpRequest](XMLHttpRequest)
+
+## [Web technology For developers](https://developer.mozilla.org/en-US/docs/Web)
