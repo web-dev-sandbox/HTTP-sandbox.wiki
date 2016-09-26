@@ -6,4 +6,4 @@ Welcome to the HTTP-sandbox wiki!
 
 * [Web technology For developers](https://developer.mozilla.org/en-US/docs/Web)
 
-* [ How To Make Cross Domain Request In jQuery](https://www.youtube.com/watch?v=zwLskz4HP44)
+* [ How To Make Cross Domain Request In jQuery [Youtube]](https://www.youtube.com/watch?v=zwLskz4HP44)
