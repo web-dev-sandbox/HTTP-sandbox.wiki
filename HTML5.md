@@ -1,0 +1,1 @@
+* [Are You Ready for HTML5?](https://jvaneyck.wordpress.com/2013/10/02/are-you-ready-for-html5/)
